@@ -1,0 +1,1 @@
+This folder contains my C++ programming practice, covering fundamental to advanced concepts. It includes variables, data types, control statements, loops, functions, arrays, pointers, classes, objects, Object-Oriented Programming (OOP), inheritance, polymorphism, templates, STL, and problem-solving exercises.
