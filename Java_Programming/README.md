@@ -1,0 +1,1 @@
+This folder documents my Java programming journey from basics to advanced concepts. It includes variables, data types, operators, control statements, loops, methods, arrays, strings, Object-Oriented Programming (OOP), exception handling, collections, multithreading, and practical coding exercises to improve logical thinking and problem-solving skills.
