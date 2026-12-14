@@ -1,0 +1,1 @@
+This folder contains my JavaScript learning and coding practice, from fundamental to advanced concepts. It includes variables, data types, operators, conditional statements, loops, functions, arrays, objects, DOM manipulation, events, ES6 features, asynchronous programming, and practical exercises to build strong programming and problem-solving skills.
