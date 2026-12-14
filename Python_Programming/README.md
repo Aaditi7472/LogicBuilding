@@ -1,0 +1,1 @@
+This folder contains my Python programming practice, covering basic to advanced concepts. It includes variables, data types, operators, conditional statements, loops, functions, modules, data structures, Object-Oriented Programming (OOP), exception handling, file handling, and hands-on problem-solving exercises.
